@@ -5,6 +5,7 @@ package {
 cc_library {
     name: "libvndksupport",
     native_bridge_supported: true,
+    recovery_available: true,
     llndk: {
         symbol_file: "libvndksupport.map.txt",
     },
